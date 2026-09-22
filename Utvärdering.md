@@ -1,4 +1,4 @@
-Utvärdering av gruppens arbete
+## Utvärdering av gruppens arbete
 Arbetet har varit relativt fritt och till stor del individuellt. Datasetet är begränsat i hur mycket som går att göra med det, så projektets huvudsakliga syfte har varit att visa att vi kan förstå, bearbeta och analysera data samt använda resultatet i en fungerande applikation – hela vägen från datautforskning och modellträning till backend, API och frontend.
 
 För att göra projektet mer utmanande valde vi att använda C# i backend och TypeScript/React i frontend. Dataanalyserna gjordes dessutom i Python, vilket innebar att vi fick översätta våra analyser mellan ekosystem: modellerna tränas i ML.NET i backenden och resultaten kunde jämföras mot Python-analyserna. Den grundläggande programmeringslogiken är dock densamma oavsett språk, vilket gjorde det relativt enkelt att överföra våra tidigare kunskaper.
