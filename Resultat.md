@@ -15,3 +15,7 @@ Modellerna kunde endast förklara cirka 10–14 % av variationen och presterade 
 Resultatet visar därför framför allt datasetets begränsningar. För att kunna förutsäga sömnkvalitet bättre hade det behövts fler relevanta variabler, exempelvis stress, koffein, sovmiljö och skärmtid specifikt under kvällstid.
 
 ## Livsstils-prediktor
+
+Livsstils-prediktorn uppskattar depressionspoäng utifrån skärmtid, sömnkvalitet och sömntimmar. Både analysen och modellen visade att sömnen hänger ihop mycket tydligare med depressiva symptom än skärmtiden gör. När vi lade till skärmtid i modellen blev den bara lite bättre, och den kan fortfarande bara förklara runt 15 % av variationen.
+
+Att sova två timmar kortare påverkar resultatet mer än att sitta fyra timmar extra vid skärmen. Det stämmer med studiens idé om att skärmtid påverkar måendet främst genom sömnen.
